@@ -35,13 +35,13 @@ const FILMS = {
   "brkthru": { name: "Brkthru", tag: "Quick cut, 2025", text: "A quick cut for the clothing label." },
   "dfc": { name: "Days for Clothing", tag: "Quick cut, 2025", text: "A quick cut on dfc.", links: [["Instagram", "https://www.instagram.com/reel/DQo0SnYj-rH/"], ["daysforclothing.com", "https://daysforclothing.com/"]] },
   "khilwaad": { name: "Khilwaad", tag: "Reels, 2025", text: "I worked on this IP's reels with Perception Media. 100K+ views generated.", links: [["Instagram", "https://www.instagram.com/reel/DLFMizDhuq4/"]] },
+  "seek": { clip: "hero/seek", name: "Seek Discomfort", tag: "Motion film, 2026", wide: true, text: "The internet made you seek discomfort. The obsessed don't wait.", links: [["Instagram", "https://www.instagram.com/reel/DWkIUOUktTa/"]] },
 
   /* Events */
   "iaff": { clip: "hero/iaff", name: "India AI Film Festival", tag: "Festival film, 2026", wide: true, text: "I came to Delhi and went on to host the festival at Qutub Minar with friends I met online.", links: [["Instagram", "https://www.instagram.com/reel/DU_BAXpkgQf/"]] },
   "arweave": { clip: "hero/arweave", name: "Arweave India", tag: "Event film, 2025", wide: true, text: "I was the content creator for Hacker House and both days of Arweave Day India. OnlyArweave featured it.", links: [["Instagram", "https://www.instagram.com/reel/DJHJ_NkSUjR/"], ["Hacker House", "https://x.com/thesubhratuhin/status/1915459059714843052"], ["Day 1", "https://x.com/thesubhratuhin/status/1915819068747354164"], ["Day 2", "https://x.com/thesubhratuhin/status/1916235137018368304"], ["OnlyArweave", "https://x.com/onlyarweave/status/1915828176485552547"]] },
 
   /* Spec and personal */
-  "seek": { clip: "hero/seek", name: "Seek Discomfort", tag: "Motion film, 2026", wide: true, text: "The internet made you seek discomfort. The obsessed don't wait.", links: [["Instagram", "https://www.instagram.com/reel/DWkIUOUktTa/"]] },
   "openai": { clip: "hero/openai", name: "OpenAI", tag: "Spec film, 2026", wide: true, text: "One dot, drawn out into data points." },
   "nothing": { name: "Nothing Phone (3a)", tag: "Spec motion, 2025", text: "What if Nothing was everything? Three interface studies in one frame." },
 
@@ -118,9 +118,9 @@ const LOGOS = [
 ];
 
 const SHELF = [
-  ["Brands", ["district", "urban", "preparoo", "dezerv", "bluorng", "brkthru", "dfc", "khilwaad"]],
+  ["Brands", ["district", "urban", "preparoo", "dezerv", "bluorng", "brkthru", "dfc", "khilwaad", "seek"]],
   ["Events", ["iaff", "arweave"]],
-  ["Spec", ["seek", "openai", "nothing"]]
+  ["Spec", ["openai", "nothing"]]
 ];
 
 const EPISODES = ["nyc", "ep3", "ep2", "ep1", "iaff-localhost"];
